@@ -12,6 +12,6 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install requests beautifulsoup4
-      - run: python check_hmt.py --test
+      - run: python check_hmt.py
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
